@@ -22,3 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+"taskflow-nextjs/node_modules/" 
+"taskflow-nextjs/.next/" 
